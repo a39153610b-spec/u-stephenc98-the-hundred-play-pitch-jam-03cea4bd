@@ -2,6 +2,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 // A four-line replayable game pitch, written as plain text to
 // /output/entry.txt: Name, Hook, Core loop, Why replay.
+// The four lines are joined with single newlines and no trailing newline,
+// so the file holds exactly the pitch and nothing else.
 const ENTRY = [
   "Name: Mop Quest",
   "Hook: A cozy roguelike where you play the dungeon janitor, and every monster you mop up drops a better mop.",
